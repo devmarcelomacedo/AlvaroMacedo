@@ -1,0 +1,100 @@
+:root {
+    --primary-blue: #007BFF;
+    --primary-green: #28a745;
+    --primary-yellow: #ffc107;
+    --celebration-red: #dc3545;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background: linear-gradient(45deg, var(--primary-blue), var(--primary-green), var(--primary-yellow));
+    background-size: 400% 400%;
+    animation: gradientShift 15s ease infinite;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+}
+
+@keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.container {
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    max-width: 90%;
+    width: 500px;
+}
+
+h1 {
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+button {
+    background-color: var(--primary-yellow);
+    border: none;
+    color: #333;
+    padding: 15px 30px;
+    font-size: 1.2em;
+    font-weight: bold;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+    margin-bottom: 20px;
+}
+
+button:hover {
+    background-color: #ffda6a;
+    transform: scale(1.05);
+}
+strong{
+    color: #ffc107;
+}
+
+#fotoPai {
+    margin-top: 20px;
+}
+
+#fotoPai img {
+    max-width: 100%;
+    height: auto;
+    border: 5px solid transparent;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Animação de piscar */
+.piscando {
+    animation: piscando 1s infinite alternate;
+}
+
+@keyframes piscando {
+    0% { border-color: var(--celebration-red); }
+    100% { border-color: var(--primary-yellow); }
+}
+
+/* Responsividade para telas menores */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 1.5em;
+    }
+
+    button {
+        padding: 12px 25px;
+        font-size: 1em;
+    }
+}
